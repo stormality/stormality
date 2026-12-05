@@ -12,10 +12,10 @@
 <table align="center">
   <tr>
     <td width="50%">
-      <img width="100%" src="https://github-stats-extended.vercel.app/api?username=murmelow&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E0E0E0&text_color=C9C9C9&icon_color=888888" alt="GitHub Stats">
+      <img width="100%" src="https://github-stats-extended.vercel.app/api?username=stormality&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E0E0E0&text_color=C9C9C9&icon_color=888888" alt="GitHub Stats">
     </td>
     <td width="50%">
-      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=murmelow&layout=compact&hide_border=true&bg_color=0D1117&title_color=E0E0E0&text_color=C9C9C9" alt="Top Langs">
+      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=stormality&layout=compact&hide_border=true&bg_color=0D1117&title_color=E0E0E0&text_color=C9C9C9" alt="Top Langs">
     </td>
   </tr>
 </table>
